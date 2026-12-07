@@ -1,0 +1,51 @@
+name: lmd_app
+description: Last Minutes Deal – true last minute stay deals. Flutter app for Android (Play Store), iOS, tablets and web.
+publish_to: none
+version: 1.2.0+97
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2            # app state
+  go_router: ^14.6.2          # same routes as the website
+  http: ^1.2.2                # calls your back end (/api/*)
+  shared_preferences: ^2.3.3  # dates, guests, currency, login, wishlist on the device
+  geolocator: ^13.0.2         # GPS for "near me"
+  google_fonts: ^6.2.1        # Inter, Poppins, Playfair Display
+  intl: ^0.19.0               # money and dates
+  cached_network_image: ^3.4.1
+  flutter_map: ^7.0.2         # OpenStreetMap maps (no Google key needed)
+  latlong2: ^0.9.1
+  google_sign_in: ^6.2.2
+  url_launcher: ^6.3.1        # call, email, directions
+  webview_flutter: ^4.10.0    # Nuitée payment form (web SDK) inside the app
+  flutter_cashfree_pg_sdk: ^2.5.0+53   # Cashfree checkout (partner stays, RateHawk, Hotelbeds)
+  share_plus: ^10.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.4
+
+
+flutter_launcher_icons:
+    android: true
+    ios: true
+    remove_alpha_ios: true
+    image_path: "assets/icons/MainAppIcon.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/images/
+    - assets/images/ill/
+    - assets/images/places/
+    - assets/images/splash_logo.png
+    - shorebird.yaml
